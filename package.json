@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "browserify": "^17.0.1",
+    "jssip": "^3.10.9"
+  }
+}
